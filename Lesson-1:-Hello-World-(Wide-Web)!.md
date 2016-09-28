@@ -21,5 +21,5 @@ We define protocols because it's merely a _way_ of doing things, a way of transf
 
 It's also important to define protocols _globally_, since the web is global and we want everyone to be able to send information uniformly. 
 
+It's up to software developers themselves to implement the protocols.
 
-++++++++ WORK IN PROGRESS ++++++++
